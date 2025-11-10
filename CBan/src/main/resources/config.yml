@@ -1,0 +1,30 @@
+# CBan CONFIGURATION
+
+# DO NOT CHANGE!
+file-version: 5
+
+#Main configuration, this handles most of the plugin configuration
+main:
+  enabled: true
+  default-ban-reason: Violated server rules
+  whitelist: []
+
+# VPN Detection configuration. This handles all VPN functionality of the plugin
+# API used: proxycheck.io, register to get an API key.
+vpn:
+  enabled: true
+  lookup-timeout: 15
+  announce-timeout: 300
+  api-key: null
+
+# Miscellaneous features.
+# These do not have anything to do with the cban's main functionality (being to ban players) but nevertheless
+# are cool cosmetic changes.
+misc:
+  ping-playerlist-forwarding: false
+
+# Discord Webhook Integration
+# Must include webhook URL for this to work
+discord:
+  enabled: false
+  webhook-url: null

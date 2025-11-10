@@ -1,0 +1,5 @@
+name: Example Network
+reason: Example is blocked due to abuse. Please disable your VPN or switch to another one.
+ranges:
+  - 192.168.0.1/24
+ASN: []

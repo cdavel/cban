@@ -125,7 +125,7 @@ public final class HelpCommand implements SimpleCommand {
                 }
             }
         } else {
-            final TextComponent helpMessage = Component.text().color(NamedTextColor.YELLOW).content("cban made by theconezone and cdav")
+            final TextComponent helpMessage = Component.text().color(NamedTextColor.YELLOW).content("cban made by cone and cdav")
                     .appendNewline().append(Component.text("-/ban <name> <reason> (bans the username and the IP of the user)"))
                     .appendNewline().append(Component.text("-/cban checkban <name|ip> (check if the player|ip is banned)"))
                     .appendNewline().append(Component.text("-/cban reload (reloads the config/ban lists)")

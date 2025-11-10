@@ -75,7 +75,7 @@ public class TargetBanList {
             logger.error("Failed to save/load " + listName + "! The ban system will NOT function!");
         }
 
-        // Malformed config check @author theconezone
+        // Malformed config check @author cone
         if (config.contains(listName)) {
             for (Map<?, ?> banEntry : config.getMapList(listName)) {
 

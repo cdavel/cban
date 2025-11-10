@@ -19,7 +19,7 @@ package me.cdav.cban;
 import java.util.LinkedHashMap;
 
 /**
-@author theconezone (theconezone)
+@author cone (cone)
  */
 public class TargetBanEntry {
 

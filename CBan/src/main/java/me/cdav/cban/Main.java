@@ -65,7 +65,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 
 @Plugin(name = "cban", id = "cban" , description = "A Velocity Ban Plugin" +
-        " with ASN/CIDR/IP/username ban functionality.", version = "1.0", authors = "cdav, theconezone", dependencies = @Dependency(id = "jpremium"))
+        " with ASN/CIDR/IP/username ban functionality.", version = "1.0", authors = "cdav, cone", dependencies = @Dependency(id = "jpremium"))
 public class Main {
 
     private final ProxyServer server;

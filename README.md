@@ -19,6 +19,6 @@ I might continue this at some point, expect no support.
 - JPremiumn API: https://jakubson.github.io/JPremiumCleared/index.html
 
 ###### Special Thanks to
-- theconezone - For providing his old Bukkit-based Ban plugin, which
+- cone - For providing his old Bukkit-based Ban plugin, which
 I based my plugin on.
 - Jakubson - For implementing API changes to suit my demands.
